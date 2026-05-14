@@ -1,0 +1,1 @@
+g++ -c %1 -I"C:\Users\Alan\Desktop\SFML-2.5.1\include" -o main.o && g++ main.o -o a.exe -L"C:\Users\Alan\Desktop\SFML-2.5.1\lib" -lsfml-graphics -lsfml-audio -lsfml-window -lsfml-system
